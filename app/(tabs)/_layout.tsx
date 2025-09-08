@@ -29,15 +29,29 @@ export default function TabLayout() {
       <Tabs.Screen
         name="index"
         options={{
-          title: 'Home',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
+          title: 'Accueil',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />, // Home icon
         }}
       />
       <Tabs.Screen
-        name="explore"
+        name="membres"
         options={{
-          title: 'Explore',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
+          title: 'Membres',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="person.3.fill" color={color} />, // Group icon
+        }}
+      />
+      <Tabs.Screen
+        name="projets"
+        options={{
+          title: 'Projets',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="hammer.fill" color={color} />, // Project icon
+        }}
+      />
+      <Tabs.Screen
+        name="formation"
+        options={{
+          title: 'Formation',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="book.fill" color={color} />, // Book icon
         }}
       />
     </Tabs>
